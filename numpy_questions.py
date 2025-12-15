@@ -68,7 +68,6 @@ def wallis_product(n_terms):
     pi : float
         The approximation of order `n_terms` of pi using the Wallis product.
     """
-
     if not isinstance(n_terms, int):
         raise ValueError("n_terms must be an integer")
     if n_terms < 0:
